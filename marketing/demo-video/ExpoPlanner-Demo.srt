@@ -1,0 +1,291 @@
+1
+00:00:03,671 --> 00:00:06,713
+Planning an expo shouldn't take twenty spreadsheets and a hundred
+
+2
+00:00:06,713 --> 00:00:08,120
+email threads.
+
+3
+00:00:08,491 --> 00:00:10,118
+Dates live in one file,
+
+4
+00:00:10,118 --> 00:00:11,710
+budgets in another.
+
+5
+00:00:11,710 --> 00:00:14,481
+Supplier contracts sit in someone's inbox,
+
+6
+00:00:14,481 --> 00:00:16,769
+and logins get shared over chat.
+
+7
+00:00:16,769 --> 00:00:19,900
+Nobody knows what's done, or what's next.
+
+8
+00:00:20,271 --> 00:00:21,992
+Meet Expo Planner:
+
+9
+00:00:21,992 --> 00:00:24,858
+one secure workspace where your whole show lives.
+
+10
+00:00:24,858 --> 00:00:26,640
+Let's take the full tour.
+
+11
+00:00:27,023 --> 00:00:28,886
+Access is invite-only.
+
+12
+00:00:28,886 --> 00:00:30,714
+There's no public sign-up:
+
+13
+00:00:30,714 --> 00:00:32,883
+your admin creates every account,
+
+14
+00:00:32,883 --> 00:00:34,935
+and passwords are stored hashed,
+
+15
+00:00:34,935 --> 00:00:36,550
+never in plain text.
+
+16
+00:00:36,933 --> 00:00:39,668
+Sign in, and the dashboard shows every upcoming show at
+
+17
+00:00:39,668 --> 00:00:41,803
+a glance: the city, the date,
+
+18
+00:00:41,803 --> 00:00:44,870
+the days left, and how far along the plan is.
+
+19
+00:00:45,253 --> 00:00:47,104
+Adding a show takes seconds.
+
+20
+00:00:47,104 --> 00:00:48,460
+Give it a name, a city,
+
+21
+00:00:48,460 --> 00:00:49,757
+a date and its progress,
+
+22
+00:00:49,757 --> 00:00:50,948
+and it drops into place,
+
+23
+00:00:50,948 --> 00:00:54,060
+in date order.
+
+24
+00:00:54,431 --> 00:00:56,365
+The side panel is your map.
+
+25
+00:00:56,365 --> 00:00:59,325
+Hover to expand it, and jump straight into any of
+
+26
+00:00:59,325 --> 00:01:01,110
+the five planning modules.
+
+27
+00:01:01,493 --> 00:01:03,922
+Expo Schedule tracks every event:
+
+28
+00:01:03,922 --> 00:01:06,964
+the venue and hall, set-up and teardown dates,
+
+29
+00:01:06,964 --> 00:01:09,220
+capacity, and status.
+
+30
+00:01:09,603 --> 00:01:11,973
+Expo Plan is your work breakdown:
+
+31
+00:01:11,973 --> 00:01:14,909
+every task, its owner, due date,
+
+32
+00:01:14,909 --> 00:01:19,100
+priority and dependencies, with budget against actual cost.
+
+33
+00:01:19,483 --> 00:01:22,513
+Every module is a full spreadsheet your team already knows
+
+34
+00:01:22,513 --> 00:01:23,598
+how to use.
+
+35
+00:01:23,598 --> 00:01:26,475
+Update a cost, and the total updates with it.
+
+36
+00:01:26,475 --> 00:01:28,633
+There's no save button to forget:
+
+37
+00:01:28,633 --> 00:01:31,169
+each edit is saved to the database half a second
+
+38
+00:01:31,169 --> 00:01:32,440
+after you type.
+
+39
+00:01:32,823 --> 00:01:34,969
+Familiar menus handle the rest:
+
+40
+00:01:34,969 --> 00:01:38,801
+formatting, rows and columns, sorting and filters,
+
+41
+00:01:38,801 --> 00:01:42,820
+and CSV import and export.
+
+42
+00:01:43,203 --> 00:01:46,115
+Expo Listing plans where each show is listed and when
+
+43
+00:01:46,115 --> 00:01:47,450
+it goes live.
+
+44
+00:01:47,833 --> 00:01:50,474
+And Expo Partners keeps every sponsor,
+
+45
+00:01:50,474 --> 00:01:53,590
+supplier and contract value in one place.
+
+46
+00:01:53,961 --> 00:01:57,168
+Platform Access holds the logins for every portal your team
+
+47
+00:01:57,168 --> 00:01:59,786
+uses. The password column is locked,
+
+48
+00:01:59,786 --> 00:02:01,779
+so team members see a padlock,
+
+49
+00:02:01,779 --> 00:02:03,690
+until they ask for access.
+
+50
+00:02:04,061 --> 00:02:06,089
+One click sends the request.
+
+51
+00:02:06,089 --> 00:02:08,306
+The admin sees it flagged in the header,
+
+52
+00:02:08,306 --> 00:02:10,240
+and approves or denies it.
+
+53
+00:02:10,599 --> 00:02:13,028
+Once approved, the passwords appear.
+
+54
+00:02:13,028 --> 00:02:15,823
+Without approval, nobody can overwrite them:
+
+55
+00:02:15,823 --> 00:02:18,180
+the server keeps the saved values.
+
+56
+00:02:18,539 --> 00:02:20,143
+Need an answer fast?
+
+57
+00:02:20,143 --> 00:02:21,805
+Ask the built-in AI assistant,
+
+58
+00:02:21,805 --> 00:02:25,540
+by typing, or by voice.
+
+59
+00:02:25,899 --> 00:02:27,786
+The activity feed shows who signed in,
+
+60
+00:02:27,786 --> 00:02:32,060
+and when. And signing out takes one confirmed click.
+
+61
+00:02:32,443 --> 00:02:35,084
+Under the hood, it's a Next.js app on a managed
+
+62
+00:02:35,084 --> 00:02:38,351
+PostgreSQL database, with Prisma keeping the schema typed.
+
+63
+00:02:38,351 --> 00:02:40,638
+Every sheet is stored as structured data,
+
+64
+00:02:40,638 --> 00:02:43,115
+sign-in uses secure session tokens,
+
+65
+00:02:43,115 --> 00:02:46,428
+and every API route checks who you are before it
+
+66
+00:02:46,428 --> 00:02:48,450
+reads or writes.
+
+67
+00:02:48,800 --> 00:02:51,324
+Expo Planner is in active development,
+
+68
+00:02:51,324 --> 00:02:53,680
+and early access is open now.
+
+69
+00:02:54,063 --> 00:02:55,454
+Book a live demo:
+
+70
+00:02:55,454 --> 00:02:57,400
+just email, or book a call.
+
+71
+00:02:57,783 --> 00:03:00,273
+Designed and built by Prateek Sahni.
+
+72
+00:03:00,273 --> 00:03:03,032
+Scan the QR code now to visit his website,
+
+73
+00:03:03,032 --> 00:03:08,150
+and explore more of his work.

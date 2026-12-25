@@ -1,0 +1,93 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id             String                  @id @default(cuid())
+  email          String                  @unique
+  name           String?
+  password       String
+  role           Role                    @default(VIEWER)
+  createdAt      DateTime                @default(now())
+  updatedAt      DateTime                @updatedAt
+  activities     Activity[]
+  accessRequests PasswordAccessRequest[]
+}
+
+model Activity {
+  id        String   @id @default(cuid())
+  userId    String
+  action    String
+  detail    String?
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([createdAt])
+  @@index([userId])
+}
+
+model PasswordAccessRequest {
+  id          String       @id @default(cuid())
+  userId      String
+  status      AccessStatus @default(PENDING)
+  requestedAt DateTime     @default(now())
+  reviewedAt  DateTime?
+  reviewedBy  String?
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([status])
+}
+
+model Show {
+  id                String   @id @default(cuid())
+  name              String
+  location          String
+  date              DateTime
+  completionPercent Int      @default(0)
+  createdBy         String
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([date])
+}
+
+model Module {
+  id     String  @id @default(cuid())
+  slug   String  @unique
+  name   String
+  order  Int
+  sheets Sheet[]
+}
+
+model Sheet {
+  id        String   @id @default(cuid())
+  moduleId  String
+  name      String
+  order     Int      @default(0)
+  data      Json     @default("[]")
+  config    Json?
+  updatedAt DateTime @updatedAt
+  module    Module   @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+
+  @@unique([moduleId, name])
+  @@index([moduleId])
+}
+
+enum Role {
+  ADMIN
+  EDITOR
+  VIEWER
+}
+
+enum AccessStatus {
+  PENDING
+  APPROVED
+  DENIED
+}

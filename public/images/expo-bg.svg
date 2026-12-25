@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#040C1A"/>
+      <stop offset="55%" stop-color="#0A1830"/>
+      <stop offset="100%" stop-color="#0F1E3A"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#152038"/>
+      <stop offset="100%" stop-color="#050C1C"/>
+    </linearGradient>
+    <radialGradient id="gC" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#2E7AF0" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#2E7AF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gL" cx="15%" cy="62%" r="30%">
+      <stop offset="0%" stop-color="#2E7AF0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2E7AF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="85%" cy="58%" r="30%">
+      <stop offset="0%" stop-color="#2E7AF0" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2E7AF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gO" cx="62%" cy="72%" r="22%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp1" cx="22%" cy="2%" r="38%" fx="22%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp2" cx="52%" cy="2%" r="32%" fx="52%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp3" cx="80%" cy="2%" r="38%" fx="80%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#040C1A" stop-opacity="0.75"/>
+      <stop offset="18%" stop-color="#040C1A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="botFade" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#040C1A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#040C1A" stop-opacity="0.88"/>
+    </linearGradient>
+    <radialGradient id="vigRad" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="fb3"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="fb6"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="fb10"><feGaussianBlur stdDeviation="10"/></filter>
+
+    <!-- Person symbols: anchor = feet at (0,0), head at top -->
+    <symbol id="ps" viewBox="-20 -100 40 100" overflow="visible">
+      <ellipse cx="0" cy="-89" rx="10" ry="11" fill="currentColor"/>
+      <path d="M-17,-78 C-17,-60 -14,-45 -13,-38 L13,-38 C14,-45 17,-60 17,-78 C12,-81 -12,-81 -17,-78Z" fill="currentColor"/>
+      <path d="M-13,-38 L-15,0 L-5,0 L-3,-38Z" fill="currentColor"/>
+      <path d="M3,-38 L5,0 L15,0 L13,-38Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="pg" viewBox="-28 -100 56 100" overflow="visible">
+      <ellipse cx="0" cy="-89" rx="10" ry="11" fill="currentColor"/>
+      <path d="M-17,-78 C-17,-60 -14,-45 -13,-38 L13,-38 C14,-45 17,-60 17,-78 C12,-81 -12,-81 -17,-78Z" fill="currentColor"/>
+      <path d="M17,-72 L46,-58 L43,-52 L13,-66Z" fill="currentColor"/>
+      <path d="M-17,-72 L-21,-52 L-14,-50 L-11,-70Z" fill="currentColor"/>
+      <path d="M-13,-38 L-15,0 L-5,0 L-3,-38Z" fill="currentColor"/>
+      <path d="M3,-38 L5,0 L15,0 L13,-38Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="pw" viewBox="-22 -100 44 100" overflow="visible">
+      <ellipse cx="2" cy="-89" rx="10" ry="11" fill="currentColor"/>
+      <path d="M-15,-78 C-14,-60 -11,-44 -10,-38 L16,-38 C17,-44 19,-60 19,-78 C14,-81 -10,-81 -15,-78Z" fill="currentColor"/>
+      <path d="M-10,-38 L-16,0 L-6,0 L-2,-38Z" fill="currentColor"/>
+      <path d="M2,-38 L8,0 L18,0 L14,-38Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="pb" viewBox="-22 -100 44 100" overflow="visible">
+      <ellipse cx="0" cy="-89" rx="10" ry="11" fill="currentColor"/>
+      <path d="M-17,-78 C-17,-60 -14,-45 -13,-38 L13,-38 C14,-45 17,-60 17,-78 C12,-81 -12,-81 -17,-78Z" fill="currentColor"/>
+      <path d="M14,-72 L24,-64 L21,-58 L11,-66Z" fill="currentColor"/>
+      <path d="M-17,-72 L-20,-56 L-13,-54 L-10,-70Z" fill="currentColor"/>
+      <path d="M-13,-38 L-14,0 L-4,0 L-3,-38Z" fill="currentColor"/>
+      <path d="M3,-38 L4,0 L14,0 L13,-38Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+
+  <!-- ── BG ── -->
+  <rect width="1440" height="900" fill="url(#bgGrad)"/>
+
+  <!-- ── CEILING STRUCTURE ── -->
+  <rect x="0" y="0" width="1440" height="28" fill="#0A1628"/>
+  <rect x="0" y="28" width="1440" height="6" fill="#112038" opacity="0.9"/>
+  <rect x="0" y="58" width="1440" height="3" fill="#112038" opacity="0.6"/>
+  <rect x="0" y="85" width="1440" height="2" fill="#142440" opacity="0.4"/>
+  <!-- Cross beams -->
+  <rect x="0" y="34" width="1440" height="10" fill="#0E1C34" opacity="0.7"/>
+  <!-- Column drops -->
+  <rect x="95"  y="34" width="14" height="480" fill="#0E1C34" opacity="0.55"/>
+  <rect x="355" y="34" width="11" height="460" fill="#0E1C34" opacity="0.45"/>
+  <rect x="715" y="34" width="14" height="450" fill="#0E1C34" opacity="0.5"/>
+  <rect x="1075" y="34" width="11" height="460" fill="#0E1C34" opacity="0.45"/>
+  <rect x="1335" y="34" width="14" height="480" fill="#0E1C34" opacity="0.55"/>
+  <!-- Perspective lines from vanishing point -->
+  <line x1="720" y1="34" x2="0"    y2="520" stroke="#182C52" stroke-width="1.5" opacity="0.3"/>
+  <line x1="720" y1="34" x2="360"  y2="520" stroke="#182C52" stroke-width="1"   opacity="0.22"/>
+  <line x1="720" y1="34" x2="720"  y2="520" stroke="#182C52" stroke-width="1.5" opacity="0.28"/>
+  <line x1="720" y1="34" x2="1080" y2="520" stroke="#182C52" stroke-width="1"   opacity="0.22"/>
+  <line x1="720" y1="34" x2="1440" y2="520" stroke="#182C52" stroke-width="1.5" opacity="0.3"/>
+
+  <!-- ── FLOOR ── -->
+  <polygon points="0,520 1440,520 1440,900 0,900" fill="url(#floorGrad)"/>
+  <!-- Floor grid horizontal -->
+  <line x1="0" y1="590" x2="1440" y2="590" stroke="#1A2E52" stroke-width="1.5" opacity="0.3"/>
+  <line x1="0" y1="665" x2="1440" y2="665" stroke="#1A2E52" stroke-width="1.5" opacity="0.25"/>
+  <line x1="0" y1="745" x2="1440" y2="745" stroke="#1A2E52" stroke-width="1"   opacity="0.2"/>
+  <line x1="0" y1="828" x2="1440" y2="828" stroke="#1A2E52" stroke-width="1"   opacity="0.15"/>
+  <!-- Floor grid radial from horizon -->
+  <line x1="720" y1="520" x2="0"    y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.22"/>
+  <line x1="720" y1="520" x2="288"  y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.18"/>
+  <line x1="720" y1="520" x2="504"  y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.15"/>
+  <line x1="720" y1="520" x2="720"  y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.22"/>
+  <line x1="720" y1="520" x2="936"  y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.15"/>
+  <line x1="720" y1="520" x2="1152" y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.18"/>
+  <line x1="720" y1="520" x2="1440" y2="900" stroke="#1A2E52" stroke-width="1" opacity="0.22"/>
+
+  <!-- ── EXHIBITION BOOTHS ── -->
+
+  <!-- Booth 1 – far left -->
+  <rect x="18"  y="355" width="210" height="175" fill="#0D1B30" rx="2"/>
+  <rect x="18"  y="355" width="210" height="26"  fill="#152340" rx="2"/>
+  <rect x="18"  y="355" width="210" height="3"   fill="#2E7AF0" opacity="0.5"/>
+  <rect x="30"  y="396" width="186" height="95"  fill="#0A1525"/>
+  <rect x="36"  y="402" width="174" height="12"  fill="#2E7AF0" opacity="0.18" rx="1"/>
+  <rect x="36"  y="421" width="120" height="7"   fill="#2E7AF0" opacity="0.1"  rx="1"/>
+  <rect x="36"  y="435" width="148" height="7"   fill="#2E7AF0" opacity="0.08" rx="1"/>
+  <rect x="36"  y="449" width="100" height="7"   fill="#2E7AF0" opacity="0.07" rx="1"/>
+  <rect x="30"  y="505" width="186" height="22"  fill="#152340" rx="1"/>
+
+  <!-- Booth 2 – center-left -->
+  <rect x="288" y="318" width="272" height="210" fill="#0C1A2E" rx="2"/>
+  <rect x="288" y="318" width="272" height="30"  fill="#142240" rx="2"/>
+  <rect x="288" y="318" width="272" height="3"   fill="#2E7AF0" opacity="0.6"/>
+  <rect x="305" y="365" width="238" height="118" fill="#09152A"/>
+  <rect x="312" y="372" width="224" height="14"  fill="#2E7AF0" opacity="0.15" rx="1"/>
+  <rect x="312" y="394" width="160" height="8"   fill="#2E7AF0" opacity="0.1"  rx="1"/>
+  <rect x="312" y="409" width="185" height="8"   fill="#2E7AF0" opacity="0.08" rx="1"/>
+  <rect x="312" y="424" width="130" height="8"   fill="#2E7AF0" opacity="0.07" rx="1"/>
+  <rect x="305" y="498" width="238" height="24"  fill="#142240" rx="1"/>
+
+  <!-- Booth 3 – center (featured / largest) -->
+  <rect x="578" y="272" width="284" height="256" fill="#0B192C" rx="2"/>
+  <rect x="578" y="272" width="284" height="32"  fill="#132040" rx="2"/>
+  <rect x="578" y="272" width="284" height="3"   fill="#2E7AF0" opacity="0.7"/>
+  <!-- Large display screen -->
+  <rect x="596" y="320" width="248" height="162" fill="#081221" rx="2"/>
+  <rect x="600" y="324" width="240" height="154" fill="#2E7AF0" opacity="0.04" rx="1"/>
+  <!-- Screen content lines -->
+  <rect x="610" y="334" width="220" height="14"  fill="#2E7AF0" opacity="0.2"  rx="1"/>
+  <rect x="610" y="356" width="170" height="8"   fill="#FFFFFF" opacity="0.07" rx="1"/>
+  <rect x="610" y="371" width="190" height="8"   fill="#FFFFFF" opacity="0.06" rx="1"/>
+  <rect x="610" y="386" width="140" height="8"   fill="#FFFFFF" opacity="0.05" rx="1"/>
+  <rect x="610" y="404" width="200" height="8"   fill="#2E7AF0" opacity="0.1"  rx="1"/>
+  <rect x="610" y="419" width="120" height="8"   fill="#2E7AF0" opacity="0.08" rx="1"/>
+  <rect x="596" y="496" width="248" height="28"  fill="#132040" rx="1"/>
+
+  <!-- Booth 4 – center-right -->
+  <rect x="900" y="325" width="255" height="200" fill="#0C1A2E" rx="2"/>
+  <rect x="900" y="325" width="255" height="28"  fill="#142240" rx="2"/>
+  <rect x="900" y="325" width="255" height="3"   fill="#2E7AF0" opacity="0.55"/>
+  <rect x="916" y="370" width="222" height="110" fill="#09152A"/>
+  <rect x="924" y="378" width="206" height="12"  fill="#2E7AF0" opacity="0.15" rx="1"/>
+  <rect x="924" y="397" width="148" height="8"   fill="#2E7AF0" opacity="0.1"  rx="1"/>
+  <rect x="924" y="412" width="170" height="8"   fill="#2E7AF0" opacity="0.08" rx="1"/>
+  <rect x="916" y="492" width="222" height="24"  fill="#142240" rx="1"/>
+
+  <!-- Booth 5 – far right -->
+  <rect x="1210" y="348" width="218" height="178" fill="#0D1B30" rx="2"/>
+  <rect x="1210" y="348" width="218" height="26"  fill="#152340" rx="2"/>
+  <rect x="1210" y="348" width="218" height="3"   fill="#2E7AF0" opacity="0.5"/>
+  <rect x="1224" y="388" width="190" height="98"  fill="#0A1525"/>
+  <rect x="1230" y="395" width="178" height="12"  fill="#2E7AF0" opacity="0.18" rx="1"/>
+  <rect x="1230" y="414" width="125" height="7"   fill="#2E7AF0" opacity="0.1"  rx="1"/>
+  <rect x="1230" y="428" width="155" height="7"   fill="#2E7AF0" opacity="0.08" rx="1"/>
+  <rect x="1224" y="500" width="190" height="22"  fill="#152340" rx="1"/>
+
+  <!-- Hanging banner / overhead sign above center booth -->
+  <rect x="658" y="100" width="124" height="148" fill="#0D1B2E" opacity="0.7" rx="3"/>
+  <rect x="664" y="107" width="112" height="134" fill="#0A1525" opacity="0.9" rx="2"/>
+  <rect x="668" y="114" width="104" height="3"   fill="#2E7AF0" opacity="0.5"/>
+  <rect x="672" y="124" width="96"  height="10"  fill="#2E7AF0" opacity="0.25" rx="1"/>
+  <rect x="672" y="142" width="70"  height="6"   fill="#FFFFFF" opacity="0.08" rx="1"/>
+  <rect x="672" y="156" width="82"  height="6"   fill="#FFFFFF" opacity="0.07" rx="1"/>
+  <rect x="672" y="170" width="60"  height="6"   fill="#2E7AF0" opacity="0.15" rx="1"/>
+  <!-- Rope/wire from ceiling -->
+  <line x1="700" y1="34" x2="700" y2="100" stroke="#1A2E52" stroke-width="2" opacity="0.6"/>
+  <line x1="740" y1="34" x2="740" y2="100" stroke="#1A2E52" stroke-width="2" opacity="0.6"/>
+
+  <!-- ── ATMOSPHERIC GLOWS ── -->
+  <rect width="1440" height="900" fill="url(#gC)"/>
+  <rect width="1440" height="900" fill="url(#gL)"/>
+  <rect width="1440" height="900" fill="url(#gR)"/>
+  <rect width="1440" height="900" fill="url(#gO)"/>
+  <rect width="1440" height="900" fill="url(#sp1)"/>
+  <rect width="1440" height="900" fill="url(#sp2)"/>
+  <rect width="1440" height="900" fill="url(#sp3)"/>
+
+  <!-- ── PEOPLE ── -->
+
+  <!-- FAR — ~45px tall, blurred, ghostly -->
+  <g filter="url(#fb6)">
+    <!-- Far left booth visitors -->
+    <g color="#1E3265" opacity="0.5">
+      <use href="#ps" transform="translate(138,498) scale(0.44)"/>
+      <use href="#pb" transform="translate(165,495) scale(0.45)"/>
+    </g>
+    <!-- Far center crowd -->
+    <g color="#1E3265" opacity="0.45">
+      <use href="#ps" transform="translate(624,514) scale(0.43)"/>
+      <use href="#pg" transform="translate(651,510) scale(0.45)"/>
+      <use href="#ps" transform="translate(676,516) scale(0.42)"/>
+      <use href="#pw" transform="translate(700,512) scale(0.44)"/>
+    </g>
+    <!-- Far right visitors -->
+    <g color="#1E3265" opacity="0.48">
+      <use href="#ps"  transform="translate(1018,506) scale(0.44)"/>
+      <use href="#pg"  transform="translate(1045,502) scale(0.46)"/>
+    </g>
+    <!-- Far right booth -->
+    <g color="#1E3265" opacity="0.45">
+      <use href="#pb" transform="translate(1264,500) scale(0.43)"/>
+      <use href="#ps" transform="translate(1290,504) scale(0.44)"/>
+    </g>
+  </g>
+
+  <!-- MID — ~72px tall, slight blur -->
+  <g filter="url(#fb3)">
+    <!-- Left cluster: 3 networking -->
+    <g color="#24386E" opacity="0.68">
+      <use href="#pg" transform="translate(106,612) scale(0.70)"/>
+      <use href="#ps" transform="translate(148,616) scale(0.72)"/>
+      <use href="#pb" transform="translate(186,613) scale(0.68)"/>
+    </g>
+    <!-- Left-center: greeting / handshake -->
+    <g color="#25396F" opacity="0.7">
+      <use href="#pg" transform="translate(418,604) scale(0.72)"/>
+      <use href="#pg" transform="translate(476,604) scale(-0.72,0.72)"/>
+    </g>
+    <!-- Center: 4-person discussion -->
+    <g color="#24386E" opacity="0.68">
+      <use href="#ps" transform="translate(656,596) scale(0.70)"/>
+      <use href="#pg" transform="translate(694,592) scale(0.73)"/>
+      <use href="#pb" transform="translate(732,597) scale(0.69)"/>
+      <use href="#pw" transform="translate(768,594) scale(0.71)"/>
+    </g>
+    <!-- Right-center: 2 at display -->
+    <g color="#25396F" opacity="0.67">
+      <use href="#pb" transform="translate(978,606) scale(0.71)"/>
+      <use href="#ps" transform="translate(1016,608) scale(0.73)"/>
+    </g>
+    <!-- Right cluster: 3 networking -->
+    <g color="#24386E" opacity="0.66">
+      <use href="#ps" transform="translate(1274,600) scale(0.69)"/>
+      <use href="#pg" transform="translate(1314,595) scale(0.71)"/>
+      <use href="#pw" transform="translate(1354,602) scale(0.68)"/>
+    </g>
+    <!-- Scattered walkers mid -->
+    <g color="#223468" opacity="0.6">
+      <use href="#pw" transform="translate(320,622) scale(0.67)"/>
+      <use href="#pw" transform="translate(1130,618) scale(0.70)"/>
+      <use href="#ps" transform="translate(548,608) scale(0.69)"/>
+      <use href="#ps" transform="translate(860,610) scale(0.68)"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND — 130-155px tall, no blur, partially cropped at bottom -->
+  <!-- Far-left walker -->
+  <g color="#2C4485" opacity="0.82">
+    <use href="#pw" transform="translate(42,828) scale(1.32)"/>
+  </g>
+  <!-- Left duo in conversation -->
+  <g color="#2A4282" opacity="0.8">
+    <use href="#pg" transform="translate(185,848) scale(1.38)"/>
+    <use href="#pg" transform="translate(278,846) scale(-1.34,1.34)"/>
+  </g>
+  <!-- Center-left single walking -->
+  <g color="#2B4383" opacity="0.77">
+    <use href="#pw" transform="translate(490,858) scale(1.42)"/>
+  </g>
+  <!-- Center: 3 meeting -->
+  <g color="#2C4485" opacity="0.8">
+    <use href="#ps" transform="translate(680,842) scale(1.36)"/>
+    <use href="#pg" transform="translate(735,838) scale(1.40)"/>
+    <use href="#pb" transform="translate(796,844) scale(1.33)"/>
+  </g>
+  <!-- Right-center duo -->
+  <g color="#2A4282" opacity="0.78">
+    <use href="#pg" transform="translate(978,850) scale(1.38)"/>
+    <use href="#ps" transform="translate(1040,846) scale(1.35)"/>
+  </g>
+  <!-- Right walker -->
+  <g color="#2B4383" opacity="0.75">
+    <use href="#pw" transform="translate(1196,855) scale(1.44)"/>
+  </g>
+  <!-- Far-right at booth -->
+  <g color="#2A4080" opacity="0.8">
+    <use href="#pb" transform="translate(1374,836) scale(1.30)"/>
+  </g>
+
+  <!-- ── FINAL OVERLAYS ── -->
+  <rect width="1440" height="900" fill="url(#topFade)"/>
+  <rect width="1440" height="160" y="740" fill="url(#botFade)"/>
+  <rect width="1440" height="900" fill="url(#vigRad)"/>
+</svg>
